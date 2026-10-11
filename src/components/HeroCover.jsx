@@ -69,13 +69,6 @@ export default function HeroCover() {
             </span>
           </motion.h1>
 
-          {/* Divider */}
-          <motion.div
-            initial={{ scaleX:0 }}
-            animate={{ scaleX:1 }}
-            transition={{ duration:.7, delay:.9 }}
-            className="w-20 h-px origin-left mb-5"
-            style={{ background:'#c9a227' }} />
 
           {/* Sub quote */}
           <motion.p

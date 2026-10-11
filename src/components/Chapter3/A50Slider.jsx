@@ -18,7 +18,7 @@ const A50_SLIDES = [
     id: 1,
     title: 'Cái Bắt Tay Thắm Tình Quân Dân',
     category: 'Khoảnh Khắc Xúc Động • VTV',
-    desc: 'Nụ cười rạng rỡ của nữ chiến sĩ Cảnh sát Giao thông và cái đập tay nồng ấm với người dân hai bên đường diễu binh — biểu tượng son sắt cho sự gắn bó máu thịt giữa lực lượng vũ trang và Nhân dân.',
+    desc: 'Nụ cười rạng rỡ của nữ chiến sĩ Cảnh sát Giao thông và cái đập tay nồng ấm với người dân hai bên đường diễu binh - biểu tượng son sắt cho sự gắn bó máu thịt giữa lực lượng vũ trang và Nhân dân.',
     image: '/images/a50-a80/a50-1.jpg',
     tag: 'Tình quân dân'
   },
@@ -56,7 +56,7 @@ const A50_SLIDES = [
   },
   {
     id: 6,
-    title: 'Tôi Yêu Việt Nam — Lòng Dân Là Gốc',
+    title: 'Tôi Yêu Việt Nam - Lòng Dân Là Gốc',
     category: 'Đại Đoàn Kết Toàn Dân',
     desc: 'Mọi thế hệ, từ người già đến lớp trẻ, cùng mang trên mình sắc đỏ Tổ quốc, hòa chung nhịp đập tự hào dân tộc, thể hiện sức mạnh nội sinh vô địch làm nên mọi kỳ tích.',
     image: '/images/a50-a80/a50-6.jpg',
@@ -182,7 +182,7 @@ export default function A50Slider() {
   return (
     <div ref={rootRef} className="w-full my-12 sm:my-16">
       {/* Header bar of the photo story */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-4 mb-6 border-b border-[#810100]/20 gap-4">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-4 mb-6 gap-4">
         <div>
           <div className="flex items-center gap-2 mb-1.5">
             <span className="p-1 rounded-md bg-[#810100] text-[#EDEBDD]">
@@ -368,7 +368,7 @@ export default function A50Slider() {
             className="fixed inset-0 z-50 bg-[#1B1717]/95 backdrop-blur-md flex flex-col justify-between p-4 sm:p-8"
           >
             {/* Header */}
-            <div className="flex items-center justify-between text-[#EDEBDD] border-b border-[#EDEBDD]/15 pb-3">
+            <div className="flex items-center justify-between text-[#EDEBDD] pb-3">
               <div className="flex items-center gap-3">
                 <span
                   className="px-3 py-1 rounded bg-[#810100] text-[#EDEBDD] text-xs font-bold uppercase tracking-wider"

@@ -32,7 +32,7 @@ export default function Footer() {
         {/* ===================================================================
             TOP BANNER: BRAND BADGE & BACK TO TOP BUTTON (Straight horizontal line)
            =================================================================== */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-8 mb-10 border-b border-[#EDEBDD]/15">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-8 mb-10">
           <div className="flex items-center gap-3">
             <span className="w-8 h-8 rounded-lg bg-[#810100] text-[#EDEBDD] flex items-center justify-center shrink-0 shadow">
               <Star className="w-4 h-4 text-amber-300 fill-amber-300" />
@@ -46,7 +46,7 @@ export default function Footer() {
               </span>
               <span className="text-[#EDEBDD]/40 hidden sm:inline">•</span>
               <span className="text-xs text-[#EDEBDD]/70 font-mono">
-                1945 — 2045 — 2130
+                1945 - 2045 - 2130
               </span>
             </div>
           </div>
@@ -65,7 +65,7 @@ export default function Footer() {
         {/* ===================================================================
             3 BALANCED COLUMNS (Perfect baseline alignment across all columns)
            =================================================================== */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 pb-12 border-b border-[#EDEBDD]/15 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 pb-12 items-start">
           
           {/* COLUMN 1: PUBLICATION TITLE & QUOTE (Span 5) */}
           <div className="md:col-span-5 flex flex-col justify-start">
@@ -92,7 +92,7 @@ export default function Footer() {
                 className="text-xs font-bold uppercase tracking-wider text-amber-300"
                 style={{ fontFamily: FONT_HEADING }}
               >
-                — Chủ tịch Hồ Chí Minh
+                - Chủ tịch Hồ Chí Minh
               </p>
             </div>
 
@@ -147,7 +147,7 @@ export default function Footer() {
 
             {/* Two-column straight tabular grid */}
             <div className="space-y-3.5 text-xs">
-              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2 pb-2.5 border-b border-[#EDEBDD]/10">
+              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2 pb-2.5">
                 <span className="font-bold text-[#EDEBDD] tracking-wide" style={{ fontFamily: FONT_HEADING }}>
                   VĂN KIỆN:
                 </span>
@@ -156,7 +156,7 @@ export default function Footer() {
                 </span>
               </div>
 
-              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2 pb-2.5 border-b border-[#EDEBDD]/10">
+              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2 pb-2.5">
                 <span className="font-bold text-[#EDEBDD] tracking-wide" style={{ fontFamily: FONT_HEADING }}>
                   HÌNH ẢNH:
                 </span>
@@ -165,7 +165,7 @@ export default function Footer() {
                 </span>
               </div>
 
-              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2 pb-2.5 border-b border-[#EDEBDD]/10">
+              <div className="grid grid-cols-[105px_1fr] items-baseline gap-2 pb-2.5">
                 <span className="font-bold text-[#EDEBDD] tracking-wide" style={{ fontFamily: FONT_HEADING }}>
                   XUẤT BẢN:
                 </span>

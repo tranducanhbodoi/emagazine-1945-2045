@@ -2,15 +2,11 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   TrendingUp,
-  Ship,
-  Building2,
-  Milestone,
   Cpu,
   Globe2,
   HeartHandshake,
   GraduationCap,
   Sparkles,
-  ArrowUpRight,
   ShieldCheck,
   Quote,
   Camera,
@@ -26,48 +22,13 @@ import InfrastructureSlider from './InfrastructureSlider';
 import PeopleLifeSlider from './PeopleLifeSlider';
 import TradeDiplomacySlider from './TradeDiplomacySlider';
 import WorldBankGDPChart from './WorldBankGDPChart';
-
-// 4 Main Economic Infographic Stats
-const ECONOMIC_STATS = [
-  {
-    value: '8,02%',
-    sub: 'Nửa đầu 2026: Đạt 8,18%',
-    label: 'Tốc độ tăng trưởng GDP',
-    desc: 'Tạo nền tảng vững chắc để hướng tới các mục tiêu tăng trưởng hai con số, duy trì vị thế dẫn đầu khu vực.',
-    icon: TrendingUp,
-    badge: 'GDP Bứt Phá'
-  },
-  {
-    value: '> 930 tỷ USD',
-    sub: 'Xuất siêu 20,03 tỷ USD (10 năm liên tiếp)',
-    label: 'Tổng Kim ngạch Xuất Nhập Khẩu',
-    desc: 'Sáu tháng đầu năm 2026 đạt 549,69 tỷ USD, tăng 27% so với cùng kỳ. Việt Nam vững vàng trong top 20 toàn cầu.',
-    icon: Ship,
-    badge: 'Giao Thương Quốc Tế'
-  },
-  {
-    value: '529,6 tỷ USD',
-    sub: 'Hơn 45.400 dự án còn hiệu lực',
-    label: 'Vốn Đầu tư FDI Đăng Ký',
-    desc: 'Chỉ 6 tháng đầu năm 2026 đã thu hút 34,65 tỷ USD (tăng 61%), bùng nổ chuyển dịch vào công nghệ cao và bán dẫn.',
-    icon: Building2,
-    badge: 'Dòng Vốn Quốc Tế'
-  },
-  {
-    value: '3.345 km',
-    sub: '1.711 km đường bộ ven biển',
-    label: 'Hạ tầng Cao tốc Hoàn thiện',
-    desc: 'Đột phá năng lực vận tải, kết nối các vùng kinh tế trọng điểm, tối ưu hóa không gian phát triển toàn diện.',
-    icon: Milestone,
-    badge: 'Đột Phá Hạ Tầng'
-  }
-];
+import EconomicStructurePieChart from './EconomicStructurePieChart';
 
 export default function ChapterTwo() {
   const [showInfographicModal, setShowInfographicModal] = useState(false);
 
   return (
-    <section id="chuong-2" className="bg-[#FAF9F5] text-neutral-800 py-16 sm:py-24 border-t border-neutral-200">
+    <section id="chuong-2" className="bg-[#FAF9F5] text-neutral-800 py-16 sm:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* =================================================================
@@ -93,10 +54,10 @@ export default function ChapterTwo() {
             Những chuyển biến sâu sắc và bứt phá toàn diện
           </h3>
 
-          <div className="w-16 sm:w-24 h-1.5 bg-[#810100] mx-auto mt-4 sm:mt-6 rounded-full" />
+          <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-5 sm:mt-6 rounded-full" />
 
           {/* Lead introductory paragraph */}
-          <p className="mt-8 text-lg sm:text-xl md:text-2xl text-neutral-700 leading-relaxed font-normal max-w-3xl mx-auto italic">
+          <p className="mt-6 sm:mt-8 text-lg sm:text-xl md:text-2xl text-neutral-700 leading-relaxed font-normal max-w-3xl mx-auto italic">
             “Nếu như trong những năm tháng gian khổ của chiến tranh, sức mạnh lòng dân được hiện thực hóa thành ý chí bảo vệ độc lập, thì trong thời bình, nguồn lực ấy tiếp tục được chuyển hóa thành sức mạnh kinh tế - xã hội.”
           </p>
         </motion.div>
@@ -110,6 +71,7 @@ export default function ChapterTwo() {
             <h4 className="font-anton text-2xl sm:text-3xl md:text-4xl text-[#1B1717] uppercase tracking-wide">
               Những Bước Tiến Ngoạn Mục Của Nền Kinh Tế Năng Động
             </h4>
+            <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-4 rounded-full" />
           </div>
 
           {/* Main Visual Image (Above Text) */}
@@ -140,56 +102,9 @@ export default function ChapterTwo() {
             </p>
           </div>
 
-          {/* 4 Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {ECONOMIC_STATS.map((stat, idx) => {
-              const IconComp = stat.icon;
-              return (
-                <motion.div
-                  key={stat.label}
-                  initial={{ opacity: 0, y: 25 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: idx * 0.12 }}
-                  whileHover={{ y: -6, scale: 1.02 }}
-                  className="bg-white rounded-3xl p-6 sm:p-7 border border-neutral-200/90 shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col justify-between relative overflow-hidden group"
-                >
-                  <div className="absolute top-0 right-0 w-28 h-28 bg-[#810100]/5 rounded-bl-full pointer-events-none group-hover:scale-110 transition-transform duration-500" />
-
-                  <div>
-                    <div className="flex items-center justify-between mb-4">
-                      <div className="w-12 h-12 rounded-2xl bg-[#810100]/10 text-[#810100] flex items-center justify-center group-hover:bg-[#810100] group-hover:text-white transition-colors duration-300">
-                        <IconComp className="w-6 h-6" />
-                      </div>
-                      <span className="px-2.5 py-1 rounded-full bg-[#FAF9F5] border border-neutral-200 text-[11px] font-semibold text-neutral-600">
-                        {stat.badge}
-                      </span>
-                    </div>
-
-                    <div className="font-anton text-3xl sm:text-4xl text-[#810100] tracking-wide mb-1">
-                      {stat.value}
-                    </div>
-
-                    <div className="text-xs font-bold text-[#630000] mb-2">
-                      {stat.sub}
-                    </div>
-
-                    <h5 className="font-anton text-base sm:text-lg text-neutral-900 mb-2">
-                      {stat.label}
-                    </h5>
-
-                    <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
-                      {stat.desc}
-                    </p>
-                  </div>
-
-                  <div className="mt-6 pt-4 border-t border-neutral-100 flex items-center justify-between text-xs text-[#810100] font-semibold">
-                    <span>Số liệu thống kê</span>
-                    <ArrowUpRight className="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                  </div>
-                </motion.div>
-              );
-            })}
+          {/* Interactive Pie Chart: Chuyển dịch cơ cấu kinh tế (1986 vs 2024) */}
+          <div className="mb-14">
+            <EconomicStructurePieChart />
           </div>
 
           {/* Infrastructure narrative text */}
@@ -414,7 +329,8 @@ export default function ChapterTwo() {
               </p>
 
               {/* 3 Metric Cards */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6">
+
                 <div className="p-4 sm:p-5 rounded-2xl bg-white/5 border border-white/10">
                   <span className="text-xs text-neutral-400 block mb-1">Chỉ số Đổi mới sáng tạo (GII) 2025</span>
                   <span className="font-anton text-2xl sm:text-3xl text-red-400 block">Vị trí 44 / 139</span>
@@ -442,7 +358,8 @@ export default function ChapterTwo() {
             className="w-full bg-[#EDEBDD] rounded-3xl p-8 sm:p-10 md:p-12 border-2 border-[#810100]/25 shadow-xl mb-8 relative overflow-hidden"
           >
             {/* PHẦN 1: NGOẠI GIAO (Đưa lên trên) */}
-            <div className="pb-8 border-b border-[#810100]/20">
+            <div className="pb-8">
+
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-anton tracking-wider uppercase mb-4">
                 <Globe2 className="w-3.5 h-3.5" />
                 Vị thế Ngoại giao & Hội nhập Toàn cầu
@@ -483,11 +400,11 @@ export default function ChapterTwo() {
               </div>
 
               <h5 className="font-anton text-2xl sm:text-3xl md:text-4xl text-[#810100] uppercase mb-4 leading-snug">
-                Tăng Trưởng 96 Lần So Với Năm 1986
+                Quy Mô Nền Kinh Tế Bứt Phá Toàn Diện
               </h5>
 
               <p className="text-sm sm:text-base md:text-lg text-neutral-800 leading-relaxed font-normal mb-4">
-                So với thời điểm bắt đầu Đổi mới năm 1986, quy mô nền kinh tế đến năm 2023 đã tăng trưởng tới <strong>96 lần</strong>. Việt Nam chính thức đứng trong tốp 40 nền kinh tế lớn nhất thế giới và top 20 quốc gia hàng đầu về quy mô thương mại và thu hút đầu tư quốc tế.
+                Từ một nền kinh tế còn gặp nhiều khó khăn thời điểm bắt đầu Đổi mới năm 1986, Việt Nam đã bứt phá mạnh mẽ, chính thức đứng trong tốp 40 nền kinh tế lớn nhất thế giới và top 20 quốc gia hàng đầu về quy mô thương mại và thu hút đầu tư quốc tế.
               </p>
 
               <p className="text-xs sm:text-sm text-neutral-600 italic">
@@ -544,13 +461,14 @@ export default function ChapterTwo() {
                   “Đây là thời điểm “hội tụ” tổng hòa các lợi thế, sức mạnh để đưa đất nước bước vào kỷ nguyên mới, kỷ nguyên vươn mình <span className="inline-block">của dân tộc.”</span>
                 </blockquote>
 
-                <div className="pt-6 border-t border-[#EDEBDD]/20 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                <div className="pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+
                   <div>
                     <p className="font-anton text-xl sm:text-2xl text-[#FAF9F5] tracking-wider uppercase">
                       Tổng Bí thư, Chủ tịch nước Tô Lâm
                     </p>
                     <p className="text-xs sm:text-sm text-[#EDEBDD]/80 font-medium">
-                      Thông điệp bước vào Kỷ nguyên mới — Kỷ nguyên vươn mình của dân tộc
+                      Thông điệp bước vào Kỷ nguyên mới - Kỷ nguyên vươn mình của dân tộc
                     </p>
                   </div>
                 </div>

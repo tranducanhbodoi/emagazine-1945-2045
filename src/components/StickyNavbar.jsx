@@ -63,7 +63,7 @@ export default function StickyNavbar() {
             Từ Mùa Thu 1945 Đến Khát Vọng 2045
           </span>
           <span className="font-anton tracking-wider text-xs text-[#810100] uppercase sm:hidden">
-            1945 — 2045
+            1945 - 2045
           </span>
         </button>
 

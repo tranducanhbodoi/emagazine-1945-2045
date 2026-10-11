@@ -55,7 +55,7 @@ const matchingEvents = [
   { id: 'A', text: 'Bắt đầu công cuộc Đổi mới toàn diện' },
   { id: 'B', text: 'Việt Nam trở thành nước phát triển, thu nhập cao' },
   { id: 'C', text: 'Trở thành quốc gia XHCN phát triển trình độ cao' },
-  { id: 'D', text: 'Cách mạng Tháng Tám — khai sinh nước Việt Nam' },
+  { id: 'D', text: 'Cách mạng Tháng Tám - khai sinh nước Việt Nam' },
   { id: 'E', text: 'Trở thành nước có công nghiệp hiện đại, thu nhập trung bình cao' },
 ];
 
@@ -256,7 +256,7 @@ export default function MiniQuiz() {
                   <div className="mb-5">
                     <span className="text-xs font-bold text-amber-400 uppercase tracking-widest block mb-1"
                       style={{ fontFamily: 'Plus Jakarta Sans,sans-serif' }}>
-                      Câu 5 — Trò chơi ghép cặp
+                      Câu 5 - Trò chơi ghép cặp
                     </span>
                     <h3 className="font-bold text-xl sm:text-2xl text-amber-100 uppercase"
                       style={{ fontFamily: 'Anton,sans-serif' }}>
@@ -356,8 +356,8 @@ export default function MiniQuiz() {
                       style={{ fontFamily: 'Plus Jakarta Sans,sans-serif' }}
                     >
                       {matchResult.isFull
-                        ? `🎉 5/5 — Chính xác! Bạn đã ghép đúng toàn bộ!`
-                        : `👍 ${matchResult.score}/5 — Gần đúng rồi! Xem lại các mốc 2030 và 2045.`}
+                        ? `🎉 5/5 - Chính xác! Bạn đã ghép đúng toàn bộ!`
+                        : `👍 ${matchResult.score}/5 - Gần đúng rồi! Xem lại các mốc 2030 và 2045.`}
                     </motion.div>
                   )}
                 </motion.div>
@@ -407,7 +407,7 @@ export default function MiniQuiz() {
           </div>
 
           {/* Navigation Footer */}
-          <div className="px-6 sm:px-10 py-4 border-t border-neutral-800 flex items-center justify-between bg-neutral-950/60">
+          <div className="px-6 sm:px-10 py-4 flex items-center justify-between bg-neutral-950/60">
             {/* Prev */}
             <button
               disabled={page === 0}

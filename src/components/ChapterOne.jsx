@@ -78,7 +78,7 @@ export default function ChapterOne() {
             Nguồn lực quyết định mọi thắng lợi lịch sử
           </h3>
 
-          <div className="w-16 sm:w-20 h-1 bg-[#810100] mx-auto mt-4 sm:mt-6 rounded-full" />
+          <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-5 sm:mt-6 rounded-full" />
         </motion.div>
 
         {/* =================================================================
@@ -120,6 +120,7 @@ export default function ChapterOne() {
             <h4 className="font-anton text-2xl sm:text-3xl text-[#810100] uppercase tracking-wide">
               Những cột mốc lịch sử chói lọi của dân tộc
             </h4>
+            <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-3.5 mb-2 rounded-full" />
             <p className="text-xs sm:text-sm text-neutral-600 mt-1">
               (Nhấp vào từng mốc thời gian để xem phân tích chi tiết)
             </p>
@@ -203,7 +204,7 @@ export default function ChapterOne() {
                           transition={{ duration: 0.35, ease: 'easeInOut' }}
                           className="overflow-hidden"
                         >
-                          <div className="pt-4 mt-4 border-t border-neutral-100">
+                          <div className="pt-4 mt-4">
                             {/* Summary callout */}
                             <div className="p-3.5 sm:p-4 rounded-xl bg-[#FAF9F5] border-l-4 border-[#810100] mb-3">
                               <p className="text-xs sm:text-sm text-neutral-800 font-semibold leading-relaxed">
@@ -286,7 +287,7 @@ export default function ChapterOne() {
                 “Chúng ta có Tuyên ngôn Độc lập là nhờ Cách mạng tháng Tám, mà có được Cách mạng tháng Tám là nhờ rất nhiều yếu tố, trong đó quan trọng nhất là sức mạnh của trí dân, lòng dân, niềm tin của dân. Có niềm tin của dân là có tất cả”
               </motion.blockquote>
 
-              <div className="pt-4 border-t border-[#810100]/20">
+              <div className="pt-4">
                 <p className="font-anton text-lg sm:text-xl text-[#810100] tracking-wide uppercase">
                   PGS.TS Bùi Đình Phong
                 </p>
@@ -311,6 +312,7 @@ export default function ChapterOne() {
             <h4 className="font-anton text-2xl sm:text-4xl text-[#1B1717] uppercase tracking-wide mt-1">
               Bài học lịch sử về cội nguồn sức mạnh dân tộc
             </h4>
+            <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-4 rounded-full" />
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start relative">
@@ -434,8 +436,8 @@ export default function ChapterOne() {
             </div>
 
             {/* Right: Quote in vibrant red */}
-            <div className="md:col-span-7 p-8 sm:p-10 md:p-12 flex flex-col justify-center">
-              <span className="inline-block px-3 py-1 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-anton tracking-widest uppercase mb-4">
+            <div className="md:col-span-7 p-8 sm:p-10 md:p-12 flex flex-col justify-center items-start">
+              <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-anton tracking-widest uppercase mb-4 w-fit self-start shadow-sm">
                 Lời dặn của Bác
               </span>
 
@@ -444,7 +446,7 @@ export default function ChapterOne() {
               </blockquote>
 
               <p className="font-anton text-base sm:text-lg text-neutral-800 uppercase tracking-wide">
-                — Chủ tịch Hồ Chí Minh
+                - Chủ tịch Hồ Chí Minh
               </p>
             </div>
           </div>

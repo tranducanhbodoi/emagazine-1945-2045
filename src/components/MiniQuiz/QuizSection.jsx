@@ -275,7 +275,7 @@ export default function QuizSection() {
   return (
     <section
       id="mini-quiz"
-      className="py-20 md:py-32 relative overflow-hidden bg-[#EDEBDD] border-t border-[#810100]/20"
+      className="py-20 md:py-32 relative overflow-hidden bg-[#EDEBDD]"
       style={{ fontFamily: FONT_GOOGLE_SANS }}
     >
       {/* Decorative ambient background accents */}
@@ -297,6 +297,7 @@ export default function QuizSection() {
           >
             MINI QUIZ LỊCH SỬ
           </h2>
+          <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-4 mb-3 rounded-full" />
           <p
             className="text-xl sm:text-2xl text-[#1B1717] mt-2 font-normal text-center !text-center mx-auto"
             style={{ fontFamily: FONT_ACME, textAlign: 'center' }}
@@ -320,7 +321,7 @@ export default function QuizSection() {
           </div>
 
           {/* Subheader Pagination Indicator Bar */}
-          <div className="px-6 sm:px-10 py-4 bg-[#F9F8F3] border-b border-neutral-200/80 flex items-center justify-between flex-wrap gap-3">
+          <div className="px-6 sm:px-10 py-4 bg-[#F9F8F3] flex items-center justify-between flex-wrap gap-3">
             <div className="flex items-center gap-2">
               <span className="text-xs uppercase tracking-wider font-bold text-[#810100]">
                 {currentPage === 0
@@ -640,7 +641,7 @@ export default function QuizSection() {
                     <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start mb-6">
                       {/* Left Column: Years */}
                       <div className="md:col-span-4 space-y-3">
-                        <div className="flex items-center justify-between pb-2 border-b border-neutral-200">
+                        <div className="flex items-center justify-between pb-2">
                           <span className="text-xs font-bold uppercase tracking-wider text-neutral-500 font-mono">
                             CỘT MỐC NĂM
                           </span>
@@ -716,7 +717,7 @@ export default function QuizSection() {
 
                       {/* Right Column: Events */}
                       <div className="md:col-span-8 space-y-3">
-                        <div className="flex items-center justify-between pb-2 border-b border-neutral-200">
+                        <div className="flex items-center justify-between pb-2">
                           <span className="text-xs font-bold uppercase tracking-wider text-neutral-500 font-mono">
                             MỤC TIÊU / SỰ KIỆN LỊCH SỬ
                           </span>
@@ -821,7 +822,7 @@ export default function QuizSection() {
                                 className="text-xl sm:text-2xl font-bold text-emerald-900 uppercase"
                                 style={{ fontFamily: FONT_ANTON }}
                               >
-                                5/5 — Chính xác tuyệt đối!
+                                5/5 - Chính xác tuyệt đối!
                               </h4>
                               <p className="text-sm sm:text-base text-emerald-800 mt-1">
                                 Chúc mừng bạn đã nắm vững toàn bộ các mốc son lịch sử và tầm nhìn phát triển của dân tộc.
@@ -839,7 +840,7 @@ export default function QuizSection() {
                                   className="text-lg font-bold text-amber-900 uppercase"
                                   style={{ fontFamily: FONT_ANTON }}
                                 >
-                                  {matchingResult.score}/5 — Gần đúng rồi!
+                                  {matchingResult.score}/5 - Gần đúng rồi!
                                 </h4>
                                 <p className="text-sm text-amber-900 mt-1 leading-relaxed">
                                   Hãy thử nhìn lại các mốc:{' '}
@@ -865,7 +866,7 @@ export default function QuizSection() {
                   </div>
 
                   {/* Complete Banner at bottom */}
-                  <div className="mt-8 pt-4 border-t border-neutral-200 flex items-center justify-between flex-wrap gap-3">
+                  <div className="mt-8 pt-4 flex items-center justify-between flex-wrap gap-3">
                     <span className="text-xs text-neutral-500 italic">
                       Hoàn thành bài Quiz để củng cố toàn bộ bức tranh lịch sử 1945–2045.
                     </span>
@@ -885,7 +886,7 @@ export default function QuizSection() {
           {/* ===================================================================
               BOTTOM PAGINATION FOOTER
              =================================================================== */}
-          <div className="px-6 sm:px-10 py-4 bg-[#F9F8F3] border-t border-neutral-200/80 flex items-center justify-between">
+          <div className="px-6 sm:px-10 py-4 bg-[#F9F8F3] flex items-center justify-between">
             {/* Prev button */}
             <button
               onClick={handlePrev}

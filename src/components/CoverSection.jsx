@@ -68,13 +68,8 @@ export default function CoverSection() {
               </span>
             </motion.h1>
 
-            {/* Divider line */}
-            <motion.div
-              initial={{ scaleX: 0 }}
-              animate={{ scaleX: 1 }}
-              transition={{ delay: 0.7, duration: 0.8 }}
-              className="w-20 sm:w-24 h-[2px] bg-[#EDEBDD]/60 mx-auto mb-4 sm:mb-6"
-            />
+            {/* Short centered accent dash */}
+            <div className="w-14 h-1.5 bg-[#EDEBDD]/80 mx-auto my-5 rounded-full" />
 
             {/* Quote: Centered only */}
             <motion.p

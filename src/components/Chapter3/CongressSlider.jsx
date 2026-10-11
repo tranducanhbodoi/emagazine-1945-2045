@@ -56,7 +56,7 @@ const CONGRESS_SLIDES = [
   },
   {
     id: 6,
-    title: 'Khát Vọng Trường Tồn — Sức Sống Thế Kỷ',
+    title: 'Khát Vọng Trường Tồn - Sức Sống Thế Kỷ',
     category: 'Tầm Nhìn 100 Năm & Năm 2130',
     desc: 'Tinh thần Nghị quyết Hội nghị Trung ương 3 khóa XIV soi đường cho hành trình trường tồn, biến nội lực dân tộc và sức mạnh thời đại thành động lực phát triển bất tận.',
     image: '/images/dai-hoi/dai-hoi-3.webp',
@@ -174,7 +174,7 @@ export default function CongressSlider() {
   return (
     <div ref={rootRef} className="w-full my-12 sm:my-16">
       {/* Header bar of the photo story */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-4 mb-6 border-b border-[#810100]/20 gap-4">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-4 mb-6 gap-4">
         <div>
           <div className="flex items-center gap-2 mb-1.5">
             <span className="p-1 rounded-md bg-[#810100] text-[#EDEBDD]">
@@ -191,7 +191,7 @@ export default function CongressSlider() {
             className="text-2xl sm:text-3xl font-normal text-[#1B1717]"
             style={{ fontFamily: FONT_ANTON }}
           >
-            HỘI TỤ Ý ĐẢNG — LÒNG DÂN: TẦM NHÌN HÙNG CƯỜNG ĐẾN 2130
+            HỘI TỤ Ý ĐẢNG - LÒNG DÂN: TẦM NHÌN HÙNG CƯỜNG ĐẾN 2130
           </h3>
         </div>
 
@@ -360,7 +360,7 @@ export default function CongressSlider() {
             className="fixed inset-0 z-50 bg-[#1B1717]/95 backdrop-blur-md flex flex-col justify-between p-4 sm:p-8"
           >
             {/* Header */}
-            <div className="flex items-center justify-between text-[#EDEBDD] border-b border-[#EDEBDD]/15 pb-3">
+            <div className="flex items-center justify-between text-[#EDEBDD] pb-3">
               <div className="flex items-center gap-3">
                 <span
                   className="px-3 py-1 rounded bg-[#810100] text-[#EDEBDD] text-xs font-bold uppercase tracking-wider"

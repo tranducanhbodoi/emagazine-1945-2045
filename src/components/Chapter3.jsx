@@ -52,7 +52,7 @@ export default function Chapter3() {
         >
           Mọi thành quả đều hướng về Nhân dân
         </motion.h2>
-        <div className="w-20 h-1 bg-red-600 mx-auto mt-6 rounded-full"></div>
+
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
@@ -71,7 +71,7 @@ export default function Chapter3() {
             "Bài học sâu sắc, có ý nghĩa đặc biệt quan trọng, đó là sự nghiệp cách mạng là của Nhân dân, do Nhân dân, vì Nhân dân. Nhân dân vừa là người làm nên những thắng lợi lịch sử, vừa là nguồn sức mạnh vô tận để Đảng tồn tại và phát triển."
           </p>
           <p className="text-sm text-neutral-500 italic" style={{ fontFamily: 'Plus Jakarta Sans,sans-serif' }}>
-            — Tổng Bí thư, Chủ tịch nước Tô Lâm, bài viết "Vững bước dưới cờ Đảng" (3/2/2026)
+            - Tổng Bí thư, Chủ tịch nước Tô Lâm, bài viết "Vững bước dưới cờ Đảng" (3/2/2026)
           </p>
         </motion.div>
 
@@ -172,7 +172,7 @@ export default function Chapter3() {
           {/* Closing paragraph */}
           <p className="text-base sm:text-lg text-neutral-950 font-bold border-l-4 border-red-800 pl-5 py-1 leading-relaxed"
             style={{ fontFamily: 'Merriweather,serif' }}>
-            Bài học xương máu từ lịch sử cho thấy, một dân tộc muốn vươn lên hùng cường bắt buộc phải dựa vào chính nội lực của mình. Dẫu tranh thủ tối đa sự hợp tác quốc tế, nhân tố quyết định thắng lợi vẫn là nội lực dân tộc — kết tinh từ lòng yêu nước, ý chí tự cường, nguồn nhân lực chất lượng cao và tiềm lực cơ sở vật chất vững chắc.
+            Bài học xương máu từ lịch sử cho thấy, một dân tộc muốn vươn lên hùng cường bắt buộc phải dựa vào chính nội lực của mình. Dẫu tranh thủ tối đa sự hợp tác quốc tế, nhân tố quyết định thắng lợi vẫn là nội lực dân tộc - kết tinh từ lòng yêu nước, ý chí tự cường, nguồn nhân lực chất lượng cao và tiềm lực cơ sở vật chất vững chắc.
           </p>
         </div>
 

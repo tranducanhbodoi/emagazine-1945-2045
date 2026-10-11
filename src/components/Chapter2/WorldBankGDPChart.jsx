@@ -240,7 +240,7 @@ export default function WorldBankGDPChart() {
       <div className="absolute top-0 right-0 w-80 h-80 bg-[#810100]/5 rounded-bl-full pointer-events-none" />
 
       {/* Header & Mode Switcher */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-5 border-b border-neutral-200/80">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-5">
         <div>
           <div className="flex items-center gap-2 mb-2">
             <span className="px-3 py-1 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-anton tracking-wider uppercase flex items-center gap-1.5">
@@ -253,10 +253,10 @@ export default function WorldBankGDPChart() {
           </div>
 
           <h4 className="font-anton text-2xl sm:text-3xl text-[#1B1717] uppercase tracking-wide leading-tight">
-            Quy Mô GDP Việt Nam (1985 — 2024): Tăng Trưởng 96 Lần
+            Quy Mô GDP Việt Nam (1985 - 2024)
           </h4>
           <p className="text-xs sm:text-sm text-neutral-600 mt-1 max-w-2xl leading-relaxed">
-            Minh chứng định lượng từ Ngân hàng Thế giới — hỗ trợ thanh trượt tùy chỉnh khoảng năm trực quan như trên cổng dữ liệu gốc.
+            Minh chứng định lượng từ Ngân hàng Thế giới - hỗ trợ thanh trượt tùy chỉnh khoảng năm trực quan như trên cổng dữ liệu gốc.
           </p>
         </div>
       </div>
@@ -457,7 +457,7 @@ export default function WorldBankGDPChart() {
             {/* =================================================================
                 ORIGINAL WORLD BANK TIME RANGE SLIDER FOOTER (1985 - 2024)
                ================================================================= */}
-            <div className="border-t border-neutral-200 bg-[#F8F9FA] flex flex-col sm:flex-row sm:items-center">
+            <div className="bg-[#F8F9FA] flex flex-col sm:flex-row sm:items-center">
               {/* Left Box: Active Range Display + Clickable Reset */}
               <div className="px-6 py-3.5 border-b sm:border-b-0 sm:border-r border-neutral-200 shrink-0 flex items-center justify-between sm:justify-start gap-3 bg-white/70">
                 <span className="font-bold text-base sm:text-lg text-neutral-800 font-sans tracking-tight">
@@ -558,8 +558,8 @@ export default function WorldBankGDPChart() {
             Nguồn dữ liệu: <strong>Ngân hàng Thế giới (World Bank Data)</strong> • Mã chỉ số: NY.GDP.MKTP.CD • Kéo 2 nút tròn để phóng to khoảng năm mong muốn.
           </p>
 
-          {/* 5 Key Milestone Summary Cards */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mt-6">
+          {/* 4 Key Milestone Summary Cards */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-6">
             <div
               onClick={() => setYearRange({ start: 1985, end: 1995 })}
               className={`p-3.5 rounded-2xl cursor-pointer transition-all duration-200 ${
@@ -568,8 +568,8 @@ export default function WorldBankGDPChart() {
                   : 'bg-[#EDEBDD]/60 hover:bg-[#EDEBDD] border border-[#810100]/20'
               }`}
             >
-              <span className="text-[10.5px] font-semibold text-neutral-500 block uppercase">1985 — 1995</span>
-              <span className="font-anton text-lg sm:text-xl text-[#810100] block my-0.5">14 — 20 Tỷ USD</span>
+              <span className="text-[10.5px] font-semibold text-neutral-500 block uppercase">1985 - 1995</span>
+              <span className="font-anton text-lg sm:text-xl text-[#810100] block my-0.5">14 - 20 Tỷ USD</span>
               <p className="text-[10.5px] text-neutral-600 leading-tight">Khởi đầu Đổi mới & Bình thường hóa quan hệ</p>
             </div>
 
@@ -581,8 +581,8 @@ export default function WorldBankGDPChart() {
                   : 'bg-[#EDEBDD]/60 hover:bg-[#EDEBDD] border border-[#810100]/20'
               }`}
             >
-              <span className="text-[10.5px] font-semibold text-neutral-500 block uppercase">1995 — 2005</span>
-              <span className="font-anton text-lg sm:text-xl text-[#810100] block my-0.5">20 — 57 Tỷ USD</span>
+              <span className="text-[10.5px] font-semibold text-neutral-500 block uppercase">1995 - 2005</span>
+              <span className="font-anton text-lg sm:text-xl text-[#810100] block my-0.5">20 - 57 Tỷ USD</span>
               <p className="text-[10.5px] text-neutral-600 leading-tight">Hội nhập kinh tế khu vực, vượt mốc 50B</p>
             </div>
 
@@ -595,10 +595,10 @@ export default function WorldBankGDPChart() {
               }`}
             >
               <div className="flex items-center justify-between">
-                <span className="text-[10.5px] font-bold text-amber-900 block uppercase">2005 — 2015</span>
+                <span className="text-[10.5px] font-bold text-amber-900 block uppercase">2005 - 2015</span>
                 <span className="px-1.5 py-0.2 rounded bg-amber-200 text-amber-900 text-[9px] font-bold">WTO</span>
               </div>
-              <span className="font-anton text-lg sm:text-xl text-amber-900 block my-0.5">57 — 239 Tỷ USD</span>
+              <span className="font-anton text-lg sm:text-xl text-amber-900 block my-0.5">57 - 239 Tỷ USD</span>
               <p className="text-[10.5px] text-amber-800 leading-tight">Gia nhập WTO, vào nhóm thu nhập trung bình</p>
             </div>
 
@@ -610,25 +610,9 @@ export default function WorldBankGDPChart() {
                   : 'bg-[#EDEBDD]/60 hover:bg-[#EDEBDD] border border-[#810100]/20'
               }`}
             >
-              <span className="text-[10.5px] font-semibold text-neutral-500 block uppercase">2015 — 2024</span>
-              <span className="font-anton text-lg sm:text-xl text-[#810100] block my-0.5">239 — 476 Tỷ USD</span>
+              <span className="text-[10.5px] font-semibold text-neutral-500 block uppercase">2015 - 2024</span>
+              <span className="font-anton text-lg sm:text-xl text-[#810100] block my-0.5">239 - 476 Tỷ USD</span>
               <p className="text-[10.5px] text-neutral-600 leading-tight">Bứt phá quy mô, tiến vào tốp 40 thế giới</p>
-            </div>
-
-            <div
-              onClick={() => setYearRange({ start: 1985, end: 2024 })}
-              className={`col-span-2 sm:col-span-1 p-3.5 rounded-2xl cursor-pointer transition-all duration-200 ${
-                yearRange.start === 1985 && yearRange.end === 2024
-                  ? 'bg-[#630000] text-white shadow-lg ring-2 ring-amber-400'
-                  : 'bg-[#810100] hover:bg-[#6e0100] text-white shadow-md'
-              }`}
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-[10.5px] font-bold text-amber-200 uppercase">Toàn cảnh 40 năm</span>
-                <span className="px-1.5 py-0.2 rounded-full bg-white/20 text-[9px] font-bold">1985 - 2024</span>
-              </div>
-              <span className="font-anton text-lg sm:text-xl text-[#FFD700] block my-0.5">Tăng ~96 Lần</span>
-              <p className="text-[10.5px] text-neutral-200 leading-tight">Bấm để xem trọn vẹn toàn bộ tiến trình</p>
             </div>
           </div>
         </div>

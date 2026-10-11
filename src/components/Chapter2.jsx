@@ -81,7 +81,7 @@ export default function Chapter2() {
           {[
             {
               title:'Tái Cấu Trúc Thể Chế & Phân Cấp Mạnh Mẽ',
-              body:'Chủ trương tái cấu trúc đơn vị hành chính cấp tỉnh gọn còn 34 tỉnh, thành phố kết hợp vận hành mô hình chính quyền địa phương 2 cấp là một bước ngoặt thể chế mang tính lịch sử. Mục tiêu cốt lõi là phân cấp phân quyền triệt để, tối ưu bộ máy và tạo xung lực phát triển mới — phản ánh phương châm "địa phương quyết, địa phương làm, địa phương chịu trách nhiệm".',
+              body:'Chủ trương tái cấu trúc đơn vị hành chính cấp tỉnh gọn còn 34 tỉnh, thành phố kết hợp vận hành mô hình chính quyền địa phương 2 cấp là một bước ngoặt thể chế mang tính lịch sử. Mục tiêu cốt lõi là phân cấp phân quyền triệt để, tối ưu bộ máy và tạo xung lực phát triển mới - phản ánh phương châm "địa phương quyết, địa phương làm, địa phương chịu trách nhiệm".',
             },
             {
               title:'An Sinh Xã Hội & Phát Triển Con Người',
@@ -89,7 +89,7 @@ export default function Chapter2() {
             },
             {
               title:'Kỷ Nguyên Khoa Học Công Nghệ',
-              body:'Nghị quyết 57-NQ/TW xác định KH&CN, đổi mới sáng tạo và chuyển đổi số là khâu đột phá chiến lược. Chỉ số GII 2025 tăng vọt lên 44/139 nền kinh tế — bằng chứng năng lực cạnh tranh đang chuyển dịch mạnh từ tài nguyên thô sang tri thức và sáng tạo.',
+              body:'Nghị quyết 57-NQ/TW xác định KH&CN, đổi mới sáng tạo và chuyển đổi số là khâu đột phá chiến lược. Chỉ số GII 2025 tăng vọt lên 44/139 nền kinh tế - bằng chứng năng lực cạnh tranh đang chuyển dịch mạnh từ tài nguyên thô sang tri thức và sáng tạo.',
             },
           ].map((card, i) => (
             <motion.div key={i}

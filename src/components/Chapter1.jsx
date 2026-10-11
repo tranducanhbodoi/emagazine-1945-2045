@@ -24,7 +24,7 @@ const TL = [
   {
     year: '1986',
     label: 'Đổi mới toàn diện',
-    title: 'Đại hội VI — Khởi đầu kỷ nguyên mới',
+    title: 'Đại hội VI - Khởi đầu kỷ nguyên mới',
     body: 'Đảng khởi xướng công cuộc Đổi mới toàn diện, chuyển đổi mô hình phát triển, đặt nền tảng cho những thành tựu kinh tế - xã hội vượt bậc sau này.',
   },
 ];
@@ -130,7 +130,7 @@ export default function Chapter1() {
                 background:'rgba(129,1,0,.04)',
               }}>
               <p className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color:S.red, fontFamily:'DM Sans,sans-serif' }}>
-                {TL[tl].year} — {TL[tl].label}
+                {TL[tl].year} - {TL[tl].label}
               </p>
               <h4 className="text-lg sm:text-xl font-bold mb-2" style={{ fontFamily:'Anton,sans-serif', color:S.dark }}>
                 {TL[tl].title}
@@ -145,7 +145,7 @@ export default function Chapter1() {
         {/* BODY PARAGRAPHS */}
         {[
           'Nhìn lại từng cột mốc chói lọi, từ ngọn lửa Cách mạng Tháng Tám 1945, âm vang Điện Biên Phủ 1954, thống nhất non sông năm 1975 cho tới công cuộc Đổi mới toàn diện 1986, một chân lý vĩnh hằng luôn được khẳng định: Nhân dân chính là gốc rễ, là nguồn đòn bẩy nội sinh quyết định mọi bước chuyển mình của dân tộc.',
-          'Bình luận về dòng chảy lịch sử này, PGS.TS Bùi Đình Phong (Học viện Chính trị Quốc gia Hồ Chí Minh) khẳng định rằng dẫu thời gian có thể trôi qua, các giá trị tư tưởng nền tảng mà Chủ tịch Hồ Chí Minh đã đúc kết trong Tuyên ngôn Độc lập — từ khát vọng tự do, quyền dân chủ cho đến chiến lược đại đoàn kết — vẫn giữ nguyên giá trị soi đường cho sự nghiệp phát triển đất nước hôm nay.',
+          'Bình luận về dòng chảy lịch sử này, PGS.TS Bùi Đình Phong (Học viện Chính trị Quốc gia Hồ Chí Minh) khẳng định rằng dẫu thời gian có thể trôi qua, các giá trị tư tưởng nền tảng mà Chủ tịch Hồ Chí Minh đã đúc kết trong Tuyên ngôn Độc lập - từ khát vọng tự do, quyền dân chủ cho đến chiến lược đại đoàn kết - vẫn giữ nguyên giá trị soi đường cho sự nghiệp phát triển đất nước hôm nay.',
         ].map((txt, i) => (
           <motion.p key={i}
             initial={{ opacity:0, y:14 }} whileInView={{ opacity:1, y:0 }} viewport={{ once:true }}
@@ -229,7 +229,7 @@ export default function Chapter1() {
               },
               {
                 head: null,
-                body: 'Thước đo niềm tin ấy phải được bồi đắp qua hành động thực tiễn — tôn trọng và bảo vệ quyền làm chủ của dân. Tinh thần "trọng dân" được Chủ tịch Hồ Chí Minh nhấn mạnh: "Trong bầu trời không gì quý bằng nhân dân. Trong thế giới không gì mạnh bằng lực lượng đoàn kết của nhân dân."',
+                body: 'Thước đo niềm tin ấy phải được bồi đắp qua hành động thực tiễn - tôn trọng và bảo vệ quyền làm chủ của dân. Tinh thần "trọng dân" được Chủ tịch Hồ Chí Minh nhấn mạnh: "Trong bầu trời không gì quý bằng nhân dân. Trong thế giới không gì mạnh bằng lực lượng đoàn kết của nhân dân."',
               },
             ].map((p, i) => (
               <motion.p key={i}
@@ -241,7 +241,7 @@ export default function Chapter1() {
               </motion.p>
             ))}
 
-            {/* Quote 2 — end of chapter 1 section */}
+            {/* Quote 2 - end of chapter 1 section */}
             <motion.blockquote
               initial={{ opacity:0, y:20 }} whileInView={{ opacity:1, y:0 }} viewport={{ once:true }}
               className="mt-10 p-8 sm:p-10"
@@ -251,12 +251,12 @@ export default function Chapter1() {
               }}>
               <p className="text-base sm:text-lg font-medium italic leading-relaxed"
                 style={{ fontFamily:'DM Sans,sans-serif', color:S.cream }}>
-                Có thể khẳng định, các định hướng mang tính bước ngoặt tại Đại hội XIV của Đảng — từ việc kiên định quan điểm "dân là gốc", củng cố vai trò lãnh đạo của Đảng đến việc coi công tác cán bộ là "gốc của mọi công việc" — chính là bước kế thừa và nâng tầm tư tưởng Hồ Chí Minh trong giai đoạn mới. Đây sẽ là bệ phóng quan trọng nhằm khơi dậy niềm tin, quy tụ sức mạnh đoàn kết toàn dân để biến khát vọng vươn mình thành những thành tựu thực tế.
+                Có thể khẳng định, các định hướng mang tính bước ngoặt tại Đại hội XIV của Đảng - từ việc kiên định quan điểm "dân là gốc", củng cố vai trò lãnh đạo của Đảng đến việc coi công tác cán bộ là "gốc của mọi công việc" - chính là bước kế thừa và nâng tầm tư tưởng Hồ Chí Minh trong giai đoạn mới. Đây sẽ là bệ phóng quan trọng nhằm khơi dậy niềm tin, quy tụ sức mạnh đoàn kết toàn dân để biến khát vọng vươn mình thành những thành tựu thực tế.
               </p>
             </motion.blockquote>
           </div>
 
-          {/* Sticky image — bac-den-tham with left dissolve */}
+          {/* Sticky image - bac-den-tham with left dissolve */}
           <div className="w-full lg:w-[45%] lg:sticky lg:top-24">
             <motion.div
               initial={{ opacity:0, scale:.97 }} whileInView={{ opacity:1, scale:1 }} viewport={{ once:true }}

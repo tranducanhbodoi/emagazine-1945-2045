@@ -19,7 +19,7 @@ const FONT_GOOGLE_SANS = "'Google Sans', 'Plus Jakarta Sans', 'Be Vietnam Pro', 
 
 export default function ChapterThree() {
   return (
-    <section id="chuong-3" className="bg-[#EDEBDD] text-[#1B1717] overflow-hidden relative border-t-2 border-[#810100]/20">
+    <section id="chuong-3" className="bg-[#EDEBDD] text-[#1B1717] overflow-hidden relative">
       {/* Subtle ambient lighting */}
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#810100]/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-1/3 left-0 w-[600px] h-[600px] bg-[#630000]/5 rounded-full blur-3xl pointer-events-none" />
@@ -64,14 +64,7 @@ export default function ChapterThree() {
           Mọi thành quả đều hướng về Nhân dân
         </motion.h1>
 
-        {/* Red ornamental bar */}
-        <motion.div
-          initial={{ width: 0 }}
-          whileInView={{ width: '96px' }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          className="h-1.5 bg-[#810100] mx-auto mt-4 sm:mt-6 rounded-full"
-        />
+        <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-5 sm:mt-6 rounded-full" />
 
         {/* Sub-intro text */}
         <motion.p
@@ -145,8 +138,8 @@ export default function ChapterThree() {
                   “Bài học sâu sắc, có ý nghĩa đặc biệt quan trọng, đó là sự nghiệp cách mạng là của Nhân dân, do Nhân dân, vì Nhân dân. Nhân dân vừa là người làm nên những thắng lợi lịch sử, vừa là nguồn sức mạnh vô tận để Đảng tồn tại và phát triển”.
                 </blockquote>
 
-                {/* Divider */}
-                <div className="w-20 h-0.5 bg-gradient-to-r from-[#810100] to-transparent mb-5" />
+
+
 
                 {/* Author Info */}
                 <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
@@ -234,7 +227,7 @@ export default function ChapterThree() {
             >
               Hai Mốc Son Lịch Sử 100 Năm
             </h3>
-            <div className="w-16 h-1.5 bg-[#810100] mx-auto mt-5 rounded-full" />
+            <div className="w-14 h-1.5 bg-[#810100] mx-auto mt-4 rounded-full" />
           </div>
 
           {/* Narrative lead text */}
@@ -421,7 +414,8 @@ export default function ChapterThree() {
               </blockquote>
 
               {/* Author signature */}
-              <div className="border-t border-[#EDEBDD]/20 pt-4 flex items-center justify-between flex-wrap gap-4">
+              <div className="pt-4 flex items-center justify-between flex-wrap gap-4">
+
                 <div>
                   <h4
                     className="text-lg sm:text-xl font-normal text-[#EDEBDD] tracking-wide"

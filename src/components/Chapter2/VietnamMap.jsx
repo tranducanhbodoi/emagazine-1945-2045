@@ -102,14 +102,14 @@ export default function VietnamMap() {
     <div className="w-full bg-[#EDEBDD] rounded-3xl p-4 sm:p-6 lg:p-7 border border-[#810100]/20 shadow-2xl relative select-none">
       
       {/* Header bar of Map Component */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-4 border-b border-[#810100]/15 gap-3 mb-4">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-4 gap-3 mb-4">
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#810100] text-[#EDEBDD] text-xs font-anton tracking-wider uppercase mb-1">
             <Compass className="w-3.5 h-3.5" />
             Bản Đồ 34 Đơn Vị Hành Chính (Theo Chuẩn VGP Chính Phủ)
           </div>
           <p className="text-xs text-neutral-600">
-            28 Tỉnh & 6 Thành phố trực thuộc Trung ương — 11 đơn vị giữ nguyên, 23 đơn vị hình thành mới
+            28 Tỉnh & 6 Thành phố trực thuộc Trung ương - 11 đơn vị giữ nguyên, 23 đơn vị hình thành mới
           </p>
         </div>
 
@@ -169,7 +169,7 @@ export default function VietnamMap() {
             >
               <RotateCcw className="w-4 h-4" />
             </button>
-            <span className="text-[10px] text-center font-bold text-neutral-500 pt-1 border-t border-neutral-200">
+            <span className="text-[10px] text-center font-bold text-neutral-500 pt-1">
               {Math.round(zoomLevel * 100)}%
             </span>
           </div>
@@ -369,7 +369,7 @@ export default function VietnamMap() {
           )}
 
           {/* Bottom helper footnote */}
-          <div className="text-[11px] text-neutral-500 text-center pt-2 border-t border-neutral-200/70">
+          <div className="text-[11px] text-neutral-500 text-center pt-2">
             Dùng nút phóng to hoặc nhấp chọn tỉnh/thành phố để xem chi tiết
           </div>
         </div>
@@ -447,7 +447,7 @@ export default function VietnamMap() {
                   {currentUnit.oldNames.join(', ')}
                 </span>
               </div>
-              <div className="flex items-center justify-between gap-2 pt-2 border-t border-neutral-200/70">
+              <div className="flex items-center justify-between gap-2 pt-2">
                 <span className="text-neutral-500 shrink-0 font-medium">Trạng thái:</span>
                 <span className={`font-bold px-2.5 py-1 rounded-md text-[11px] uppercase tracking-wide ${
                   currentUnit.isMerged ? 'bg-amber-100 text-amber-800 border border-amber-200' : 'bg-green-100 text-green-800 border border-green-200'
@@ -518,7 +518,7 @@ export default function VietnamMap() {
             </div>
 
             {/* Micro instruction */}
-            <p className="text-[11px] text-neutral-400 italic text-center pt-2 border-t border-neutral-200/60">
+            <p className="text-[11px] text-neutral-400 italic text-center pt-2">
               Nhấp hoặc di chuột để xem chi tiết
             </p>
           </div>
